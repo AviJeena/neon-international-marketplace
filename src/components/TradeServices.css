@@ -1,0 +1,301 @@
+/* TRADE SERVICES */
+
+.trade-services {
+  padding: 75px 6%;
+  background: #ffffff;
+}
+
+.trade-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* HEADING */
+
+.trade-heading {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.trade-tag {
+  color: #e66a20;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.trade-heading h2 {
+  color: #242424;
+  font-size: 32px;
+  font-weight: 750;
+  line-height: 1.3;
+  margin: 12px 0;
+}
+
+.trade-heading p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* TRADE GRID */
+
+.trade-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* TRADE CARD */
+
+.trade-card {
+  min-width: 0;
+  min-height: 235px;
+  background: #fff;
+  border: 1px solid #eee5df;
+  border-radius: 12px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  transition: 0.25s ease;
+}
+
+.trade-card:hover {
+  transform: translateY(-5px);
+  border-color: #e66a20;
+  box-shadow: 0 12px 30px rgba(80, 45, 20, 0.08);
+}
+
+/* CARD TOP */
+
+.trade-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 23px;
+}
+
+/* ICON */
+
+.trade-icon {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  background: #fff0e5;
+  color: #e66a20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+/* SERVICE TAG */
+
+.trade-service-tag {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  color: #d66b2c;
+  background: #fff6ef;
+  padding: 7px 9px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+/* CARD CONTENT */
+
+.trade-card h3 {
+  font-size: 17px;
+  line-height: 1.4;
+  color: #292929;
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+.trade-card p {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 22px;
+}
+
+/* LEARN MORE */
+
+.trade-learn-more {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #e66a20;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: auto;
+  width: fit-content;
+  transition: 0.25s ease;
+}
+
+.trade-learn-more:hover {
+  gap: 13px;
+}
+
+/* LARGE TABLETS */
+
+@media (max-width: 1100px) {
+  .trade-services {
+    padding: 65px 5%;
+  }
+
+  .trade-grid {
+    gap: 18px;
+  }
+
+  .trade-card {
+    padding: 23px;
+  }
+}
+
+/* TABLETS */
+
+@media (max-width: 850px) {
+  .trade-heading h2 {
+    font-size: 28px;
+  }
+
+  .trade-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .trade-services {
+    padding: 50px 5%;
+  }
+
+  .trade-heading {
+    margin-bottom: 30px;
+  }
+
+  .trade-tag {
+    font-size: 11px;
+  }
+
+  .trade-heading h2 {
+    font-size: 25px;
+  }
+
+  .trade-heading p {
+    font-size: 13px;
+  }
+
+  .trade-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .trade-card {
+    min-height: 210px;
+    padding: 21px;
+  }
+
+  .trade-card-top {
+    margin-bottom: 18px;
+  }
+
+  .trade-card h3 {
+    font-size: 16px;
+  }
+
+  .trade-card p {
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .trade-services {
+    padding: 40px 4%;
+  }
+
+  .trade-heading h2 {
+    font-size: 22px;
+  }
+
+  .trade-card {
+    padding: 18px;
+  }
+
+  .trade-icon {
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+  }
+
+  .trade-service-tag {
+    font-size: 8px;
+    padding: 6px 7px;
+  }
+
+  .trade-card h3 {
+    font-size: 15px;
+  }
+
+  .trade-card p {
+    font-size: 12px;
+  }
+}
+
+/* FIX: SUPPLIER CARD VISIBILITY */
+
+.supplier-section .supplier-card {
+  background-color: #ffffff !important;
+  color: #17243a !important;
+  border: 1px solid #e9edf1;
+}
+
+.supplier-section .supplier-card h3 {
+  color: #17243a !important;
+}
+
+.supplier-section .supplier-card p {
+  color: #737d8c !important;
+}
+
+.supplier-section .supplier-card .supplier-location {
+  color: #8993a1 !important;
+}
+
+.supplier-section .supplier-card .supplier-category {
+  background-color: #f1f4f8 !important;
+  color: #586579 !important;
+}
+
+.supplier-section .supplier-card .supplier-stats span {
+  color: #929baa !important;
+}
+
+.supplier-section .supplier-card .supplier-stats strong {
+  color: #26364d !important;
+}
+
+.supplier-section .supplier-card .supplier-profile-button {
+  background-color: #ffffff !important;
+  color: #e97800 !important;
+}
+
+.supplier-section .supplier-card .supplier-profile-button:hover {
+  background-color: #f58200 !important;
+  color: #ffffff !important;
+}

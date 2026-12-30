@@ -1,0 +1,540 @@
+/* RFQ SECTION */
+
+.rfq-section {
+  padding: 90px 0;
+  background: #ffffff;
+}
+
+.rfq-container {
+  width: min(1200px, 92%);
+  margin: auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 65px;
+  align-items: center;
+}
+
+/* LEFT INFORMATION */
+
+.rfq-information {
+  min-width: 0;
+}
+
+.rfq-information h2 {
+  font-size: 42px;
+  line-height: 1.2;
+  color: #17243a;
+  margin: 15px 0;
+  overflow-wrap: break-word;
+}
+
+.rfq-information h2 span {
+  color: #f58200;
+}
+
+.rfq-information > p {
+  color: #778294;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 440px;
+  margin: 0;
+}
+
+.rfq-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 38px;
+}
+
+.rfq-benefits > div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.rfq-benefit-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background: #fff2e5;
+  color: #f58200;
+}
+
+.rfq-benefits > div > div:last-child {
+  min-width: 0;
+}
+
+.rfq-benefits h4 {
+  color: #26364d;
+  font-size: 14px;
+  margin: 0 0 5px;
+}
+
+.rfq-benefits p {
+  color: #8993a1;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.rfq-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 17px;
+  margin-top: 35px;
+  background: #f8f9fb;
+  border-left: 3px solid #f58200;
+  border-radius: 5px;
+  color: #697589;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.rfq-note svg {
+  flex-shrink: 0;
+}
+
+/* FORM CARD */
+
+.rfq-form-card {
+  min-width: 0;
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(25, 40, 60, 0.07);
+}
+
+.rfq-form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 27px;
+  color: #f58200;
+}
+
+.rfq-form-heading > div {
+  min-width: 0;
+}
+
+.rfq-form-heading h3 {
+  color: #17243a;
+  font-size: 21px;
+  margin: 0 0 7px;
+}
+
+.rfq-form-heading p {
+  color: #929baa;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* FORM FIELDS */
+
+.rfq-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 19px;
+  min-width: 0;
+}
+
+.rfq-field label {
+  color: #344054;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.rfq-field label span {
+  color: #ed6b32;
+}
+
+.rfq-field input,
+.rfq-field select,
+.rfq-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 14px;
+  border: 1px solid #e1e5eb;
+  border-radius: 7px;
+  outline: none;
+  background: #ffffff;
+  color: #26364d;
+  font-family: inherit;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.rfq-field input::placeholder,
+.rfq-field textarea::placeholder {
+  color: #a1a8b3;
+}
+
+.rfq-field input:focus,
+.rfq-field select:focus,
+.rfq-field textarea:focus {
+  border-color: #f58200;
+  box-shadow: 0 0 0 3px rgba(245, 130, 0, 0.09);
+}
+
+.rfq-field textarea {
+  resize: vertical;
+  min-height: 105px;
+  line-height: 1.6;
+}
+
+.rfq-field small {
+  color: #df4444;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* TWO COLUMN FIELDS */
+
+.rfq-two-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+/* SUBMIT BUTTON */
+
+.rfq-submit-button {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 7px;
+  background: #f58200;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.rfq-submit-button:hover {
+  background: #df7000;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(245, 130, 0, 0.2);
+}
+
+.rfq-form-disclaimer {
+  text-align: center;
+  color: #a1a8b3;
+  font-size: 10px;
+  margin-top: 15px;
+  line-height: 1.5;
+}
+
+/* UPLOADED FILES */
+
+.rfq-uploaded-files {
+  margin-top: 12px;
+  padding: 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.rfq-uploaded-files > strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #1e293b;
+  font-size: 13px;
+}
+
+.rfq-file-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  padding: 8px 10px;
+  margin-top: 6px;
+  background: #ffffff;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #334155;
+}
+
+.rfq-file-item span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.rfq-file-item button {
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  color: #dc2626;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 5px;
+}
+
+.rfq-file-item button:hover {
+  background: #fee2e2;
+  border-radius: 5px;
+}
+
+/* SUCCESS SCREEN */
+
+.rfq-success {
+  text-align: center;
+  padding: 15px 0;
+}
+
+.rfq-success-icon {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #e9f8ef;
+  color: #16865b;
+}
+
+.rfq-success h3 {
+  color: #17243a;
+  font-size: 25px;
+  margin: 12px 0;
+}
+
+.rfq-success > p {
+  color: #8993a1;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.rfq-success-details {
+  margin: 25px 0;
+  padding: 18px;
+  background: #f8f9fb;
+  border-radius: 9px;
+  text-align: left;
+}
+
+.rfq-success-details > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 11px 0;
+  border-bottom: 1px solid #e9edf1;
+}
+
+.rfq-success-details > div:last-child {
+  border-bottom: none;
+}
+
+.rfq-success-details span {
+  color: #8993a1;
+  font-size: 12px;
+}
+
+.rfq-success-details strong {
+  color: #26364d;
+  font-size: 12px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.rfq-demo-notice {
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #fff7ed;
+  color: #a65a00 !important;
+  border-radius: 6px;
+  font-size: 11px !important;
+  line-height: 1.6;
+}
+
+/* MEDIUM LAPTOPS */
+
+@media (max-width: 1100px) {
+  .rfq-container {
+    gap: 40px;
+  }
+
+  .rfq-information h2 {
+    font-size: 38px;
+  }
+
+  .rfq-form-card {
+    padding: 27px;
+  }
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+  .rfq-section {
+    padding: 75px 0;
+  }
+
+  .rfq-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .rfq-information h2 {
+    font-size: 35px;
+  }
+
+  .rfq-information > p {
+    max-width: 600px;
+  }
+
+  .rfq-benefits {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .rfq-note {
+    margin-top: 25px;
+  }
+
+  .rfq-form-card {
+    width: 100%;
+  }
+}
+
+/* SMALL TABLETS */
+
+@media (max-width: 700px) {
+  .rfq-section {
+    padding: 60px 0;
+  }
+
+  .rfq-information h2 {
+    font-size: 32px;
+  }
+
+  .rfq-benefits {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .rfq-section {
+    padding: 50px 0;
+  }
+
+  .rfq-container {
+    width: 92%;
+    gap: 30px;
+  }
+
+  .rfq-information h2 {
+    font-size: 29px;
+  }
+
+  .rfq-information > p {
+    font-size: 13px;
+  }
+
+  .rfq-benefit-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+  .rfq-note {
+    padding: 14px;
+    font-size: 11px;
+  }
+
+  .rfq-form-card {
+    padding: 22px 17px;
+  }
+
+  .rfq-form-heading {
+    margin-bottom: 22px;
+  }
+
+  .rfq-form-heading h3 {
+    font-size: 18px;
+  }
+
+  .rfq-form-heading p {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .rfq-two-columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .rfq-field {
+    margin-bottom: 16px;
+  }
+
+  .rfq-success h3 {
+    font-size: 22px;
+  }
+
+  .rfq-success-details {
+    padding: 14px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .rfq-container {
+    width: 94%;
+  }
+
+  .rfq-information h2 {
+    font-size: 26px;
+  }
+
+  .rfq-form-card {
+    padding: 19px 14px;
+  }
+
+  .rfq-form-heading h3 {
+    font-size: 17px;
+  }
+
+  .rfq-field input,
+  .rfq-field select,
+  .rfq-field textarea {
+    padding: 12px 10px;
+    font-size: 12px;
+  }
+
+  .rfq-file-item {
+    gap: 7px;
+    padding: 8px;
+    font-size: 11px;
+  }
+
+  .rfq-success-details > div {
+    gap: 8px;
+  }
+
+  .rfq-success-details span,
+  .rfq-success-details strong {
+    font-size: 11px;
+  }
+}

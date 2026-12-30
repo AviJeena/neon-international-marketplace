@@ -1,0 +1,279 @@
+/* ================================
+   TOP NAVBAR
+================================ */
+
+.top-navbar {
+  background: #ff8a00;
+  color: white;
+  padding: 13px 0;
+}
+
+.nav-container {
+  width: 92%;
+  max-width: 1450px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.brand-icon {
+  background: white;
+  color: #ff8a00;
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.nav-option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.create-account {
+  background: white;
+  color: #ed7900;
+  border: none;
+  padding: 11px 19px;
+  border-radius: 22px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.25s ease;
+}
+
+.create-account:hover {
+  background: #fff2df;
+  transform: translateY(-1px);
+}
+
+/* ================================
+   SECONDARY NAVBAR
+================================ */
+
+.secondary-navbar {
+  background: white;
+  border-bottom: 1px solid #eeeeee;
+  padding: 14px 0;
+}
+
+.secondary-left,
+.secondary-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 12px;
+  color: #353535;
+}
+
+.secondary-left span,
+.secondary-right span {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.secondary-left span:hover,
+.secondary-right span:hover {
+  color: #f58200;
+}
+
+/* ================================
+   CURRENCY SELECTOR
+================================ */
+
+.currency-select {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 2px;
+  appearance: none;
+  max-width: 100%;
+}
+
+.currency-select option {
+  background: #ffffff;
+  color: #26364d;
+}
+
+/* ================================
+   LANGUAGE SELECTOR
+================================ */
+
+.language-select {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 2px;
+  appearance: none;
+  max-width: 100%;
+}
+
+.language-select option {
+  background: #ffffff;
+  color: #26364d;
+}
+
+/* ================================
+   MOBILE MENU
+================================ */
+
+.mobile-menu {
+  display: none;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 40px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.mobile-menu:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ================================
+   TABLET RESPONSIVENESS
+================================ */
+
+@media (max-width: 1024px) {
+
+  .nav-right {
+    gap: 17px;
+  }
+
+  .secondary-left,
+  .secondary-right {
+    gap: 15px;
+  }
+
+  .brand {
+    font-size: 25px;
+  }
+
+}
+
+/* ================================
+   MOBILE RESPONSIVENESS
+================================ */
+
+@media (max-width: 768px) {
+
+  .top-navbar {
+    padding: 11px 0;
+  }
+
+  .nav-container {
+    width: 94%;
+  }
+
+  .brand {
+    font-size: 24px;
+    gap: 8px;
+  }
+
+  .brand-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .nav-right {
+    gap: 12px;
+  }
+
+  .nav-option,
+  .create-account,
+  .secondary-left,
+  .secondary-right {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: flex;
+  }
+
+  .secondary-navbar {
+    padding: 0;
+    border: none;
+  }
+
+}
+
+/* ================================
+   SMALL MOBILE DEVICES
+================================ */
+
+@media (max-width: 480px) {
+
+  .nav-container {
+    width: 92%;
+  }
+
+  .brand {
+    font-size: 22px;
+  }
+
+  .brand-icon {
+    width: 33px;
+    height: 33px;
+    border-radius: 8px;
+  }
+
+  .nav-right {
+    gap: 8px;
+  }
+
+  .mobile-menu {
+    min-width: 38px;
+    min-height: 38px;
+  }
+
+}
+
+/* ================================
+   EXTRA SMALL DEVICES
+================================ */
+
+@media (max-width: 360px) {
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .brand-icon {
+    width: 31px;
+    height: 31px;
+  }
+
+}
